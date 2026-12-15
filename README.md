@@ -1,1 +1,1 @@
-# glory_yazan
+# JXE-GLORY-V2
